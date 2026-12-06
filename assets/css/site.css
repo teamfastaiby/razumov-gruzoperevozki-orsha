@@ -151,3 +151,22 @@ em{font-style:normal;color:var(--peach2)}
  .gal{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.r{opacity:1;transform:none}.mq__t{animation:none}}
+/* цветовые блоки */
+.sec--dark{background:var(--ink);color:var(--cream)}
+.sec--dark h1,.sec--dark h2,.sec--dark h3{color:var(--cream)}
+.sec--dark .lead{color:rgba(247,241,229,.72)}
+.sec--dark .kick,.sec--dark .mono{color:var(--peach)}
+.sec--dark .kick::before{background:var(--peach)}
+.sec--dark .card{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.14)}
+.sec--dark .card p{color:rgba(247,241,229,.72)}
+.sec--dark .row{border-color:rgba(255,255,255,.16)}
+.sec--dark .row p{color:rgba(247,241,229,.7)}
+.sec--dark .row i{color:var(--peach)}
+.sec--dark .rows{border-color:rgba(255,255,255,.3)}
+.sec--peach{background:linear-gradient(160deg,#F7D8C4,#F3C6AC 55%,#EFB99B)}
+.sec--mint{background:linear-gradient(160deg,#E6EFE8,#DCEAE0)}
+.sec--sand{background:linear-gradient(160deg,#F3E9D4,#EFE1C6)}
+.sec--dark .btn{background:var(--peach);color:#2A1A13}
+.sec--dark .btn--o{border-color:rgba(247,241,229,.4);color:var(--cream)}
+.sec--dark .spec__i{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14)}
+.sec--dark .spec__i span{color:rgba(247,241,229,.62)}
